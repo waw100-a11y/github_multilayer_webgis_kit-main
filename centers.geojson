@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C1",
+        "name": "مركز حي المعيزيلة",
+        "sector": "الشرق",
+        "status": "نشط"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.812,
+          24.7565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C2",
+        "name": "مركز شمال الرياض",
+        "sector": "الشمال",
+        "status": "نشط"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.738,
+          24.774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C3",
+        "name": "مركز وسط الرياض",
+        "sector": "الوسط",
+        "status": "نشط"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.6753,
+          24.7136
+        ]
+      }
+    }
+  ]
+}
